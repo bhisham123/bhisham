@@ -1,0 +1,41 @@
+/* Mobile and tablet overrides; the original desktop theme is unchanged. */
+@media (max-width: 991.98px) {
+    .header { width: 100%; }
+    .header .navbar { padding: .75rem 1rem; }
+    .header .navbar-toggler { min-width: 44px; min-height: 44px; }
+    .header .navbar-nav { width: 100%; max-width: 320px; margin: 0 auto; }
+    .header .nav-link { padding: .65rem .5rem; }
+    .header .footer { padding: 0 1rem .5rem; }
+    .header .footer p { margin-bottom: 0; }
+    .main-wrapper .container { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .main-wrapper .heading { margin-top: 1.5rem !important; font-size: 1.8rem; }
+    .about-section { padding-top: 1.5rem !important; padding-bottom: 2rem !important; }
+    .about-section h2.title { margin-top: 0 !important; font-size: 1.5rem; }
+    .about-section h4 { font-size: 1.25rem; }
+    .about-section p, .about-section li { font-size: 1rem; overflow-wrap: anywhere; text-align: left !important; }
+    .about-section ul, .about-section ol { padding-left: 1.25rem; }
+    .contact-page .about-section h4, .contact-page .about-section p,
+    .education-page .about-section h4, .education-page .about-section p {
+        display: block !important; vertical-align: baseline !important;
+    }
+    .contact-page .about-section p { margin-left: 0 !important; }
+    .contact-page .about-section font, .education-page .about-section font { font-size: 1rem; }
+}
+
+/* Body typography on desktop and mobile. */
+body {
+    color: #1a1a1a;
+    -webkit-font-smoothing: auto;
+    -moz-osx-font-smoothing: auto;
+}
+
+/* Content hyperlinks on desktop and mobile. */
+.main-wrapper a {
+    color: #356582;
+}
+
+.main-wrapper a:hover,
+.main-wrapper a:focus-visible {
+    color: #244B66;
+    text-decoration: underline;
+}
